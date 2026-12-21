@@ -25,9 +25,9 @@ export default defineConfig(({ mode }) => {
           registerType: 'autoUpdate',
           includeAssets: ['icons/*.png', 'icons/*.svg'],
           manifest: {
-            name: 'INZET',
-            short_name: 'INZET',
-            description: "Training app voor BHV'ers - INZET",
+            name: 'INZET! Cursist',
+            short_name: 'INZET Cursist',
+            description: "Training app voor BHV'ers - INZE CursistT",
             start_url: '/INZET_Cursist/',
             display: 'standalone',
             background_color: '#f8fafc',
